@@ -1,0 +1,12 @@
+.encabezado{
+    height: 85px;
+    background: blue;
+    display: flex;
+    justify-content: space-between;
+}
+.menu{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 10px;
+}
